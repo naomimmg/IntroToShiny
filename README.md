@@ -2,7 +2,7 @@
 
 An introduction to building interactive web apps with the [Shiny](https://shiny.posit.co/) package in R, for PSYC4330.
 
-**Website:** https://naomimmg.github.io/PSYC4330/
+**Website:** https://naomimmg.github.io/IntroToShiny/
 
 - `index.html` is the whole site: a single page, served with GitHub Pages, in the same format as [PSYC3031](https://github.com/naomimmg/PSYC3031).
 - `apps/` has the code for each example app. To run one in RStudio, open its `app.R` and click **Run App**.
